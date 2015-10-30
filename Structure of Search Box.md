@@ -15,4 +15,4 @@ The "Limit to" options are inside their own div tag for each tab and, additional
 each select box is inside its own div (`<div><select></select></div>`).
 
 If you plan to define a local stylesheet to manipulate the appearance of the
-search box (recommended), use the IDs and classes guide below:
+search box (recommended), use the [IDs and classes guide](Editing Styles).
